@@ -1,6 +1,6 @@
 # Meal kit / meal delivery brands tracked by mealkitdeals
 
-Generated from `data/offers.json` at `2026-11-30T05:48:46+00:00`.
+Generated from `data/offers.json` at `2026-11-30T18:08:35+00:00`.
 
 Live listings: https://mealkitdeals.com/
 
@@ -43,7 +43,7 @@ Only fields present in the scrape are shown. Empty means the official public pag
 | Silver Cuisine | silvercuisine.com | 3 | AARP Discount First Order: • 25% Off & Free Shipping on O rders $99+ Recurring Orders: • 10 | https://www.bistromd.com/pages/silver-transition/ |
 | Nurture Life | nurturelife.com | 1 | $5 / $10 / $15 off at 10 / 14 / 21 items | https://www.nurturelife.com/ |
 | Once Upon a Farm | onceuponafarmorganics.com | 3 | 50% OFF | https://onceuponafarmorganics.com/ |
-| Raw Generation | rawgeneration.com | 3 | Skip to content 1"}' > Up to 65% OFF + Free Shipping Black Friday is Live EXTRA 20% OFF with code B (code BFCM26) | https://www.rawgeneration.com/ |
+| Raw Generation | rawgeneration.com | 3 | Skip to content 1"}' > Up to 65% OFF + Free Shipping Cyber Monday is Live EXTRA 20% OFF with code B (code BFCM26) | https://www.rawgeneration.com/ |
 | Kencko | kencko.com | 3 | 25% off | https://www.kencko.com/ |
 | Huel | huel.com | 3 | Shop now 🔥 Bestseller 20% off using code BF26 Black Edition Complete high-protein powder meal 40g protein 400 | https://huel.com/ |
 | Shef | shef.com | 2 | 30% off | https://shef.com/ |
