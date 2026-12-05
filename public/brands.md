@@ -1,6 +1,6 @@
 # Meal kit / meal delivery brands tracked by mealkitdeals
 
-Generated from `data/offers.json` at `2026-12-04T17:06:49+00:00`.
+Generated from `data/offers.json` at `2026-12-05T00:34:51+00:00`.
 
 Live listings: https://mealkitdeals.com/
 
@@ -42,7 +42,7 @@ Only fields present in the scrape are shown. Empty means the official public pag
 | Provenance Meals | provenancemeals.com | 1 | Exclusive benefits include 10% off your first order of prepared meals, access to special events and flash sales, h | https://www.provenancemeals.com/ |
 | Silver Cuisine | silvercuisine.com | 3 | AARP Discount First Order: • 25% Off & Free Shipping on O rders $99+ Recurring Orders: • 10 | https://www.bistromd.com/pages/silver-transition/ |
 | Nurture Life | nurturelife.com | 1 | $5 / $10 / $15 off at 10 / 14 / 21 items | https://www.nurturelife.com/ |
-| Once Upon a Farm | onceuponafarmorganics.com | 3 | 50% OFF | https://onceuponafarmorganics.com/ |
+| Once Upon a Farm | onceuponafarmorganics.com | 2 | Get 40% off* your first subscription box with code BOX40 | https://onceuponafarmorganics.com/ |
 | Raw Generation | rawgeneration.com | 3 | Save up to 35% + FREE SHIPPING — No Code Needed | https://www.rawgeneration.com/ |
 | Kencko | kencko.com | 3 | 25% off | https://www.kencko.com/ |
 | Huel | huel.com | 2 | Want 15% Off and the Inside Scoop | https://huel.com/ |
