@@ -1,6 +1,6 @@
 # Meal kit / meal delivery brands tracked by mealkitdeals
 
-Generated from `data/offers.json` at `2026-12-10T02:13:57+00:00`.
+Generated from `data/offers.json` at `2026-12-10T21:53:54+00:00`.
 
 Live listings: https://mealkitdeals.com/
 
@@ -33,7 +33,7 @@ Only fields present in the scrape are shown. Empty means the official public pag
 | Epicured | epicured.com | 1 | Use code FALL40 for 40% OFF + Free Shipping* on your first subscription order | https://epicured.com/ |
 | MamaSezz | mamasezz.com | 1 | 10% off your first order | https://www.mamasezz.com/ |
 | Icon Meals | iconmeals.com | 1 | 15% off | https://iconmeals.com/pages/hero |
-| Crowd Cow | crowdcow.com | 3 | Skip to footer Take 15% off orders of $199+ with code HOLIDAY15 | https://www.crowdcow.com/ |
+| Crowd Cow | crowdcow.com | 3 | Up to 30% Off | https://www.crowdcow.com/ |
 | Prep Dish | prepdish.com | 1 | Free 7-day trial | https://prepdish.com/ |
 | Magic Kitchen | magickitchen.com | 1 | Get 15% off your first order with code TRUST | https://www.magickitchen.com/ |
 | Chefs Plate | chefsplate.com | 1 | Get Up to 20 Free Meals + Free Shipping + $1 menu | https://www.chefsplate.com/ |
