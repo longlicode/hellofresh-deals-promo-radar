@@ -1,6 +1,6 @@
 # Meal kit / meal delivery brands tracked by mealkitdeals
 
-Generated from `data/offers.json` at `2026-12-21T14:03:00+00:00`.
+Generated from `data/offers.json` at `2026-12-21T18:00:11+00:00`.
 
 Live listings: https://mealkitdeals.com/
 
@@ -8,7 +8,7 @@ Only fields present in the scrape are shown. Empty means the official public pag
 
 | Brand | Domain | Live listings | Top extracted title | Source URL |
 | --- | --- | ---: | --- | --- |
-| HelloFresh | hellofresh.com | 2 | Go® Cordless Hand Blender + 10 Free Meals on Us | https://www.hellofresh.com/eat/coupon-codes-and-promotions |
+| HelloFresh | hellofresh.com | 1 | Go® Cordless Hand Blender + 10 Free Meals on Us | https://www.hellofresh.com/eat/coupon-codes-and-promotions |
 | Blue Apron | blueapron.com | 2 | Get $25 off your first 2 orders + Free Shipping with code WELCOME25 | https://blog.blueapron.com/guides/eggs-your-way-introducing-everyday-essentials |
 | Home Chef | homechef.com | 2 | 18 Free Meals + Free Shipping on your First Box | https://www.homechef.com/ |
 | Factor | factor75.com | 3 | Get 50% Off + Free Breakfast for 1 Year | https://www.factor75.com/ |
@@ -24,7 +24,7 @@ Only fields present in the scrape are shown. Empty means the official public pag
 | ModifyHealth | modifyhealth.com | 1 | SAVE 25% OFF YOUR FIRST ORDER + FREE SHIPPING WITH CODE 'THRIVE25' | https://modifyhealth.com/ |
 | Clean Eatz Kitchen | cleaneatzkitchen.com | 1 | Up to 20% off | https://www.cleaneatzkitchen.com/ |
 | EveryPlate | everyplate.com | 3 | 10% off | https://www.everyplate.com/eat/coupon-codes-and-promotions |
-| Green Chef | greenchef.com | 1 | Get 50% Off + 20% Off for Two Months* | https://www.greenchef.com/ |
+| Green Chef | greenchef.com | 1 | 50% Off | https://www.greenchef.com/ |
 | Dinnerly | dinnerly.com | 1 | Order now and get up to $180 off your first 5 boxes | https://dinnerly.com/ |
 | Sunbasket | sunbasket.com | 1 | $90 off across 4 boxes * Activate Offer Menu How It Works Values Holiday Feast Box Holi | https://sunbasket.com/ |
 | Purple Carrot | purplecarrot.com | 1 | ARLY RESOLUTION SAVINGS / GET $100 OFF FOUR ORDERS —> Shop Why Plants Gifts Log In Our Product FAQs Contact Us Log In New To Purple C | https://www.purplecarrot.com/ |
