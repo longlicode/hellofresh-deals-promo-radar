@@ -1,6 +1,6 @@
 # Meal kit / meal delivery brands tracked by mealkitdeals
 
-Generated from `data/offers.json` at `2026-12-21T03:42:39+00:00`.
+Generated from `data/offers.json` at `2026-12-21T14:03:00+00:00`.
 
 Live listings: https://mealkitdeals.com/
 
@@ -8,7 +8,7 @@ Only fields present in the scrape are shown. Empty means the official public pag
 
 | Brand | Domain | Live listings | Top extracted title | Source URL |
 | --- | --- | ---: | --- | --- |
-| HelloFresh | hellofresh.com | 1 | Get Free Breakfast for Life + 10 Free Meals on Us | https://www.hellofresh.com/eat/coupon-codes-and-promotions |
+| HelloFresh | hellofresh.com | 2 | Go® Cordless Hand Blender + 10 Free Meals on Us | https://www.hellofresh.com/eat/coupon-codes-and-promotions |
 | Blue Apron | blueapron.com | 2 | Get $25 off your first 2 orders + Free Shipping with code WELCOME25 | https://blog.blueapron.com/guides/eggs-your-way-introducing-everyday-essentials |
 | Home Chef | homechef.com | 2 | 18 Free Meals + Free Shipping on your First Box | https://www.homechef.com/ |
 | Factor | factor75.com | 3 | Get 50% Off + Free Breakfast for 1 Year | https://www.factor75.com/ |
