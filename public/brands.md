@@ -1,6 +1,6 @@
 # Meal kit / meal delivery brands tracked by mealkitdeals
 
-Generated from `data/offers.json` at `2026-12-22T05:58:52+00:00`.
+Generated from `data/offers.json` at `2026-12-22T13:26:37+00:00`.
 
 Live listings: https://mealkitdeals.com/
 
@@ -45,7 +45,7 @@ Only fields present in the scrape are shown. Empty means the official public pag
 | Once Upon a Farm | onceuponafarmorganics.com | 2 | Get 40% off* your first subscription box with code BOX40 | https://onceuponafarmorganics.com/ |
 | Raw Generation | rawgeneration.com | 3 | Save up to 35% + FREE SHIPPING — No Code Needed | https://www.rawgeneration.com/ |
 | Kencko | kencko.com | 3 | 25% off | https://www.kencko.com/ |
-| Huel | huel.com | 2 | Want 15% Off and the Inside Scoop | https://huel.com/ |
+| Huel | huel.com | 1 | Want 15% Off and the Inside Scoop | https://huel.com/ |
 | Shef | shef.com | 1 | 30% off | https://shef.com/ |
 
 ## Machine-readable offers
