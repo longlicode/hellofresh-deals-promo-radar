@@ -1,6 +1,6 @@
 # Meal kit / meal delivery brands tracked by mealkitdeals
 
-Generated from `data/offers.json` at `2026-12-24T15:46:59+00:00`.
+Generated from `data/offers.json` at `2026-12-24T22:28:16+00:00`.
 
 Live listings: https://mealkitdeals.com/
 
