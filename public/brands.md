@@ -1,6 +1,6 @@
 # Meal kit / meal delivery brands tracked by mealkitdeals
 
-Generated from `data/offers.json` at `2026-12-29T23:02:12+00:00`.
+Generated from `data/offers.json` at `2026-12-30T04:42:12+00:00`.
 
 Live listings: https://mealkitdeals.com/
 
@@ -10,7 +10,7 @@ Only fields present in the scrape are shown. Empty means the official public pag
 | --- | --- | ---: | --- | --- |
 | HelloFresh | hellofresh.com | 1 | Go® Cordless Hand Blender + 10 Free Meals on Us | https://www.hellofresh.com/eat/coupon-codes-and-promotions |
 | Blue Apron | blueapron.com | 2 | Get $25 off your first 2 orders + Free Shipping with code WELCOME25 | https://blog.blueapron.com/guides/eggs-your-way-introducing-everyday-essentials |
-| Home Chef | homechef.com | 2 | 18 Free Meals + Free Shipping on your First Box | https://www.homechef.com/ |
+| Home Chef | homechef.com | 3 | Code successfully applied for 30% off your First 3 Orders + Free Shipping on your First Box + Free Extra for Life* | https://www.homechef.com/ |
 | Factor | factor75.com | 3 | Get 50% Off + Free Breakfast for 1 Year | https://www.factor75.com/ |
 | Marley Spoon | marleyspoon.com | 1 | Up to 50% Off | https://marleyspoon.com/offer/black-friday-rtc-50p |
 | Hungryroot | hungryroot.com | 2 | 40% off your first order plus 1 free item for life | https://eat.hungryroot.com/2025-save-big |
@@ -20,7 +20,7 @@ Only fields present in the scrape are shown. Empty means the official public pag
 | Splendid Spoon | splendidspoon.com | 1 | GET 20% OFF YOUR FIRST BOX | https://splendidspoon.com/ |
 | Daily Harvest | daily-harvest.com | 3 | Shop Bundles Spend $100+, get 10% off | https://daily-harvest.com/ |
 | Sakara | sakara.com | 3 | 30% with code RESET30 | https://www.sakara.com/ |
-| Mosaic Foods | mosaicfoods.com | 1 | FIRST BOX Sign up to receive 10% off your first order and exclusive access to our best offers | https://www.mosaicfoods.com/ |
+| Mosaic Foods | mosaicfoods.com | 1 | FIRST BOX Sign up to receive 20% off your first order and exclusive access to our best offers | https://www.mosaicfoods.com/ |
 | ModifyHealth | modifyhealth.com | 1 | SAVE 25% OFF YOUR FIRST ORDER + FREE SHIPPING WITH CODE 'THRIVE25' | https://modifyhealth.com/ |
 | Clean Eatz Kitchen | cleaneatzkitchen.com | 1 | Up to 20% off | https://www.cleaneatzkitchen.com/ |
 | EveryPlate | everyplate.com | 1 | 10% off | https://www.everyplate.com/eat/coupon-codes-and-promotions |
