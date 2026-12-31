@@ -1,6 +1,6 @@
 # Meal kit / meal delivery brands tracked by mealkitdeals
 
-Generated from `data/offers.json` at `2026-12-31T04:47:19+00:00`.
+Generated from `data/offers.json` at `2026-12-31T13:50:05+00:00`.
 
 Live listings: https://mealkitdeals.com/
 
@@ -44,7 +44,7 @@ Only fields present in the scrape are shown. Empty means the official public pag
 | Nurture Life | nurturelife.com | 1 | $5 / $10 / $15 off at 10 / 14 / 21 items | https://www.nurturelife.com/ |
 | Once Upon a Farm | onceuponafarmorganics.com | 2 | Get 40% off* your first subscription box with code BOX40 | https://onceuponafarmorganics.com/ |
 | Raw Generation | rawgeneration.com | 3 | New Year Blowout: up to 65% off (code NEEDED) | https://www.rawgeneration.com/ |
-| Kencko | kencko.com | 3 | 25% off | https://www.kencko.com/ |
+| Kencko | kencko.com | 2 | 20% off | https://www.kencko.com/ |
 | Huel | huel.com | 1 | Want 15% Off and the Inside Scoop | https://huel.com/ |
 | Shef | shef.com | 1 | 30% off | https://shef.com/ |
 
